@@ -12,7 +12,11 @@ A single 1024x1024 image for the make.fun bounty
 MOCHI, a round orange tabby in a too-big teal convenience-store vest,
 works the register at exactly 3:00 in the morning. A customer in pajamas
 is buying one enormous taiyaki fish pastry, and MOCHI scans it with the
-barcode reader with total deadpan professional indifference. The item is
+barcode reader with total deadpan professional indifference. The red
+scanner beam is the frozen punchline: it catches the exact "beep" moment
+and draws the eye straight from MOCHI's flat stare to a pastry nearly as
+big as the customer, so the scale gag lands before the 3:00 clock and
+pajamas confirm how late and strange this transaction is. The item is
 absurd, the hour is absurd, and the cat's reaction to both is nothing at
 all — which is the universal night-shift face. The image reads instantly
 at thumbnail size (one cat, one register, one giant fish pastry, one
